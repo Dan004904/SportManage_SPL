@@ -1,0 +1,180 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<featureModel>
+	<properties>
+		<graphics key="autolayoutconstraints" value="true"/>
+		<graphics key="legendposition" value="786,287"/>
+		<graphics key="legendautolayout" value="false"/>
+		<graphics key="showconstraints" value="true"/>
+		<graphics key="showshortnames" value="false"/>
+		<graphics key="layout" value="horizontal"/>
+		<graphics key="showcollapsedconstraints" value="true"/>
+		<graphics key="legendhidden" value="false"/>
+		<graphics key="layoutalgorithm" value="1"/>
+	</properties>
+	<struct>
+		<and abstract="true" mandatory="true" name="SportManage_SPL">
+			<and abstract="true" mandatory="true" name="NucleoComun">
+				<graphics key="collapsed" value="false"/>
+				<and abstract="true" mandatory="true" name="C01_Autenticacion">
+					<graphics key="collapsed" value="false"/>
+					<feature mandatory="true" name="InicioSesion"/>
+					<feature mandatory="true" name="CierreSesion"/>
+					<feature mandatory="true" name="RecuperacionCuenta"/>
+				</and>
+				<and abstract="true" mandatory="true" name="C02_GestionUsuarios">
+					<graphics key="collapsed" value="false"/>
+					<feature mandatory="true" name="AltaUsuario"/>
+					<feature mandatory="true" name="EditarUsuario"/>
+					<feature mandatory="true" name="DesactivarUsuario"/>
+				</and>
+				<and abstract="true" mandatory="true" name="C03_RolesPermisos">
+					<graphics key="collapsed" value="false"/>
+					<feature mandatory="true" name="DefinirRol"/>
+					<feature mandatory="true" name="AsignarPermisos"/>
+					<feature mandatory="true" name="AutorizarOperacion"/>
+				</and>
+				<and abstract="true" mandatory="true" name="C04_GestionInstalaciones">
+					<graphics key="collapsed" value="false"/>
+					<feature mandatory="true" name="AltaInstalacion"/>
+					<feature mandatory="true" name="EditarInstalacion"/>
+					<feature mandatory="true" name="DesactivarInstalacion"/>
+				</and>
+				<and abstract="true" mandatory="true" name="C05_GestionReservas">
+					<graphics key="collapsed" value="false"/>
+					<feature mandatory="true" name="CrearReserva"/>
+					<feature mandatory="true" name="ModificarReserva"/>
+					<feature mandatory="true" name="CancelarReserva"/>
+					<feature mandatory="true" name="ValidarDisponibilidad"/>
+				</and>
+				<and abstract="true" mandatory="true" name="C06_GestionHorarios">
+					<graphics key="collapsed" value="false"/>
+					<feature mandatory="true" name="DefinirHorario"/>
+					<feature mandatory="true" name="BloquearIntervalo"/>
+					<feature mandatory="true" name="ConsultarDisponibilidad"/>
+				</and>
+				<and abstract="true" mandatory="true" name="C07_GestionTarifas">
+					<graphics key="collapsed" value="false"/>
+					<feature mandatory="true" name="CrearTarifa"/>
+					<feature mandatory="true" name="ActualizarPrecio"/>
+					<feature mandatory="true" name="ControlarVigencia"/>
+				</and>
+				<and abstract="true" mandatory="true" name="C08_RegistroPagos">
+					<graphics key="collapsed" value="false"/>
+					<feature mandatory="true" name="RegistrarTransaccion"/>
+					<feature mandatory="true" name="ConsultarEstadoPago"/>
+					<feature mandatory="true" name="EmitirComprobante"/>
+				</and>
+				<and abstract="true" mandatory="true" name="C09_HistorialReservas">
+					<graphics key="collapsed" value="false"/>
+					<feature mandatory="true" name="ConsultarHistorial"/>
+					<feature mandatory="true" name="DetalleReserva"/>
+					<feature mandatory="true" name="FiltrarReservas"/>
+				</and>
+				<and abstract="true" mandatory="true" name="C10_ReportesAdministrativos">
+					<graphics key="collapsed" value="false"/>
+					<feature mandatory="true" name="ReporteOcupacion"/>
+					<feature mandatory="true" name="ReporteIngresos"/>
+					<feature mandatory="true" name="ReporteReservas"/>
+				</and>
+				<and abstract="true" mandatory="true" name="C11_GestionOrganizaciones">
+					<graphics key="collapsed" value="false"/>
+					<feature mandatory="true" name="RegistrarOrganizacion"/>
+					<feature mandatory="true" name="EditarPerfilOrganizacion"/>
+					<feature mandatory="true" name="AsociarUsuarios"/>
+				</and>
+			</and>
+			<and abstract="true" mandatory="true" name="PuntosVariacion">
+				<graphics key="collapsed" value="false"/>
+				<or abstract="true" mandatory="true" name="VP01_TipoInstalacion">
+					<graphics key="collapsed" value="false"/>
+					<feature name="Futbol"/>
+					<feature name="Raqueta"/>
+					<feature name="Piscina"/>
+				</or>
+				<or abstract="true" mandatory="true" name="VP02_ModalidadReserva">
+					<graphics key="collapsed" value="false"/>
+					<feature name="Individual"/>
+					<feature name="Grupal"/>
+				</or>
+				<or abstract="true" mandatory="true" name="VP03_CanalPago">
+					<graphics key="collapsed" value="false"/>
+					<feature name="Presencial"/>
+					<and name="EnLinea">
+						<graphics key="collapsed" value="false"/>
+						<or abstract="true" mandatory="true" name="VP07_ProveedorPago">
+							<graphics key="collapsed" value="false"/>
+							<feature name="Stripe"/>
+							<feature name="PayPal"/>
+						</or>
+					</and>
+				</or>
+				<or abstract="true" mandatory="true" name="VP04_ModeloTarifario">
+					<graphics key="collapsed" value="false"/>
+					<feature name="Hora"/>
+					<feature name="Persona"/>
+					<feature name="Socio"/>
+				</or>
+				<or abstract="true" mandatory="true" name="VP05_Notificaciones">
+					<graphics key="collapsed" value="false"/>
+					<feature name="Correo"/>
+					<feature name="SMS"/>
+				</or>
+				<alt abstract="true" mandatory="true" name="VP06_Disponibilidad">
+					<graphics key="collapsed" value="false"/>
+					<feature name="Fija"/>
+					<feature name="Flexible"/>
+				</alt>
+			</and>
+			<and abstract="true" mandatory="true" name="ModulosOpcionales">
+				<graphics key="collapsed" value="false"/>
+				<feature name="QR"/>
+				<feature name="Membresias"/>
+				<feature name="Alquiler"/>
+				<feature name="Multisede"/>
+			</and>
+		</and>
+	</struct>
+	<constraints>
+		<rule>
+			<imp>
+				<var>Socio</var>
+				<var>Membresias</var>
+			</imp>
+		</rule>
+		<rule>
+			<imp>
+				<var>Persona</var>
+				<var>Individual</var>
+			</imp>
+		</rule>
+		<rule>
+			<imp>
+				<var>Futbol</var>
+				<var>Grupal</var>
+			</imp>
+		</rule>
+		<rule>
+			<imp>
+				<var>Flexible</var>
+				<var>Hora</var>
+			</imp>
+		</rule>
+		<rule>
+			<imp>
+				<var>Alquiler</var>
+				<disj>
+					<var>Futbol</var>
+					<var>Raqueta</var>
+				</disj>
+			</imp>
+		</rule>
+		<rule>
+			<not>
+				<conj>
+					<var>Flexible</var>
+					<var>Piscina</var>
+				</conj>
+			</not>
+		</rule>
+	</constraints>
+</featureModel>

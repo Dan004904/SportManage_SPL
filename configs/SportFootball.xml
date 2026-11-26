@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<configuration>
+	<feature automatic="selected" name="SportManage_SPL"/>
+	<feature automatic="selected" name="NucleoComun"/>
+	<feature automatic="selected" name="C01_Autenticacion"/>
+	<feature automatic="selected" name="InicioSesion"/>
+	<feature automatic="selected" name="CierreSesion"/>
+	<feature automatic="selected" name="RecuperacionCuenta"/>
+	<feature automatic="selected" name="C02_GestionUsuarios"/>
+	<feature automatic="selected" name="AltaUsuario"/>
+	<feature automatic="selected" name="EditarUsuario"/>
+	<feature automatic="selected" name="DesactivarUsuario"/>
+	<feature automatic="selected" name="C03_RolesPermisos"/>
+	<feature automatic="selected" name="DefinirRol"/>
+	<feature automatic="selected" name="AsignarPermisos"/>
+	<feature automatic="selected" name="AutorizarOperacion"/>
+	<feature automatic="selected" name="C04_GestionInstalaciones"/>
+	<feature automatic="selected" name="AltaInstalacion"/>
+	<feature automatic="selected" name="EditarInstalacion"/>
+	<feature automatic="selected" name="DesactivarInstalacion"/>
+	<feature automatic="selected" name="C05_GestionReservas"/>
+	<feature automatic="selected" name="CrearReserva"/>
+	<feature automatic="selected" name="ModificarReserva"/>
+	<feature automatic="selected" name="CancelarReserva"/>
+	<feature automatic="selected" name="ValidarDisponibilidad"/>
+	<feature automatic="selected" name="C06_GestionHorarios"/>
+	<feature automatic="selected" name="DefinirHorario"/>
+	<feature automatic="selected" name="BloquearIntervalo"/>
+	<feature automatic="selected" name="ConsultarDisponibilidad"/>
+	<feature automatic="selected" name="C07_GestionTarifas"/>
+	<feature automatic="selected" name="CrearTarifa"/>
+	<feature automatic="selected" name="ActualizarPrecio"/>
+	<feature automatic="selected" name="ControlarVigencia"/>
+	<feature automatic="selected" name="C08_RegistroPagos"/>
+	<feature automatic="selected" name="RegistrarTransaccion"/>
+	<feature automatic="selected" name="ConsultarEstadoPago"/>
+	<feature automatic="selected" name="EmitirComprobante"/>
+	<feature automatic="selected" name="C09_HistorialReservas"/>
+	<feature automatic="selected" name="ConsultarHistorial"/>
+	<feature automatic="selected" name="DetalleReserva"/>
+	<feature automatic="selected" name="FiltrarReservas"/>
+	<feature automatic="selected" name="C10_ReportesAdministrativos"/>
+	<feature automatic="selected" name="ReporteOcupacion"/>
+	<feature automatic="selected" name="ReporteIngresos"/>
+	<feature automatic="selected" name="ReporteReservas"/>
+	<feature automatic="selected" name="C11_GestionOrganizaciones"/>
+	<feature automatic="selected" name="RegistrarOrganizacion"/>
+	<feature automatic="selected" name="EditarPerfilOrganizacion"/>
+	<feature automatic="selected" name="AsociarUsuarios"/>
+	<feature automatic="selected" name="PuntosVariacion"/>
+	<feature automatic="selected" name="VP01_TipoInstalacion"/>
+	<feature manual="selected" name="Futbol"/>
+	<feature name="Raqueta"/>
+	<feature name="Piscina"/>
+	<feature automatic="selected" name="VP02_ModalidadReserva"/>
+	<feature name="Individual"/>
+	<feature automatic="selected" manual="selected" name="Grupal"/>
+	<feature automatic="selected" name="VP03_CanalPago"/>
+	<feature manual="selected" name="Presencial"/>
+	<feature automatic="selected" manual="selected" name="EnLinea"/>
+	<feature automatic="selected" name="VP07_ProveedorPago"/>
+	<feature manual="selected" name="Stripe"/>
+	<feature name="PayPal"/>
+	<feature automatic="selected" name="VP04_ModeloTarifario"/>
+	<feature manual="selected" name="Hora"/>
+	<feature name="Persona"/>
+	<feature name="Socio"/>
+	<feature automatic="selected" name="VP05_Notificaciones"/>
+	<feature manual="selected" name="Correo"/>
+	<feature name="SMS"/>
+	<feature automatic="selected" name="VP06_Disponibilidad"/>
+	<feature manual="selected" name="Fija"/>
+	<feature automatic="unselected" name="Flexible"/>
+	<feature automatic="selected" name="ModulosOpcionales"/>
+	<feature name="QR"/>
+	<feature name="Membresias"/>
+	<feature manual="selected" name="Alquiler"/>
+	<feature name="Multisede"/>
+</configuration>
